@@ -1,0 +1,220 @@
+{
+  "main": {
+    "id": "d12d5c191c35b86d",
+    "type": "split",
+    "children": [
+      {
+        "id": "67b356a636c3908e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7544a653bae962dc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Programming Language/C++ Programing Language/1.Basic Facilities/1.1 Types and Declarations/1.5.Declarations and Definitions.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1.5.Declarations and Definitions"
+            }
+          },
+          {
+            "id": "d0464e77a0c9960b",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "LIbrary/Programming Language/C++ Programming Language/The_C++_Programming_Language_4th_Edition_Bjarne_Stroustrup.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "The_C++_Programming_Language_4th_Edition_Bjarne_Stroustrup"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e17c821d48dc7ce1",
+    "type": "split",
+    "children": [
+      {
+        "id": "efaa8fa7b8850808",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "23419bd4e2d3f0ea",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "fee8c5d184684444",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "9e84f99049937b93",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "01c262235661dc18",
+    "type": "split",
+    "children": [
+      {
+        "id": "6ba2ab0ebc25909f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "270325508525e352",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "ffa149b68c0118af",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "367a2f25099eeca4",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "ff7742c84f201f8f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "7544a653bae962dc",
+  "lastOpenFiles": [
+    "Library/Programming Language/C++ Programming Language/C++.Primer.5th.Edition_2013.pdf",
+    "Programming Language/C++ Programing Language/1.Basic Facilities/1.1 Types and Declarations/1.5.Declarations and Definitions.md",
+    "Programming Language/C++ Programing Language/1.Basic Facilities/1.1 Types and Declarations/1.4.Types Overview.md",
+    "Programming Language/C++ Programing Language/1.Basic Facilities/1.1 Types and Declarations/1.3.Identifiers.md",
+    "Programming Language/C++ Programing Language/1.Basic Facilities/1.1 Types and Declarations/1.2.Character Sets.md",
+    "Library/Programming Language/C++ Programming Language/The_C++_Programming_Language_4th_Edition_Bjarne_Stroustrup.pdf",
+    "Programming Language/C++ Programing Language/1.Basic Facilities/1.1 Types and Declarations/1.1.Introduction.md",
+    "Programming Language/C++ Programing Language/1.Basic Facilities/1.1 Types and Declarations/1.8.Operators.md",
+    "Programming Language/C++ Programing Language/1.Basic Facilities/1.5 Structures, Unions/1.3.3.Unions.md",
+    "Programming Language/C++ Programing Language/1.Basic Facilities/1.5 Structures, Unions/1.3.2.Structures.md",
+    "Programming Language/C++ Programing Language/1.Basic Facilities/1.4 Pointers, Arrays, and References/1.2.4.References.md",
+    "Programming Language/C++ Programing Language/1.Basic Facilities/1.4 Pointers, Arrays, and References/1.2.3.String.md",
+    "Programming Language/C++ Programing Language/1.Basic Facilities/1.4 Pointers, Arrays, and References/1.2.2.Arrays.md",
+    "Programming Language/C++ Programing Language/1.Basic Facilities/1.4 Pointers, Arrays, and References/1.2.1.Pointers.md",
+    "Programming Language/C++ Programing Language/1.Basic Facilities/1.3 Statements/1.2.3.switch-Statement.md",
+    "Programming Language/C++ Programing Language/1.Basic Facilities/1.3 Statements/1.2.2.if-Statement.md",
+    "Programming Language/C++ Programing Language/1.Basic Facilities/1.3 Statements/1.2.1.Introduction.md",
+    "Programming Language/C++ Programing Language/1.Basic Facilities/1.3 Statements/1.2.5.while and do-while-Statement.md",
+    "Programming Language/C++ Programing Language/1.Basic Facilities/1.3 Statements/1.2.6.Loop control methods.md",
+    "Programming Language/C++ Programing Language/1.Basic Facilities/1.3 Statements/1.2.4.for-Statement.md",
+    "Programming Language/C++ Programing Language/1.Basic Facilities/1.2 Statements/1.2.4.Range-for-statement.md",
+    "Computational Intelligence/4.Multi-layer Perceptrons/4.2.Function Approximation.md",
+    "Computational Intelligence/4.Multi-layer Perceptrons/4.1.r-layer perceptron.md",
+    "Computational Intelligence/3.General Neural Networks/3.4.Training Neural Networks.md",
+    "Computational Intelligence/3.General Neural Networks/3.3.Scale Types and Encoding.md",
+    "Computational Intelligence/3.General Neural Networks/3.2.Operation of Neural Networks.md",
+    "Computational Intelligence/3.General Neural Networks/3.1.General Neural Networks.md",
+    "Computational Intelligence/4.Multi-layer Perceptrons",
+    "Computational Intelligence/3.General Neural Networks",
+    "Library/Data Structure and Algoritm/Data Structures and Algorithms in C++, 4th ed_ -- Drozdek, Adam -- 4th Edition, 2013 -- Cengage Learning _ Course Technology -- 9781133608424 -- 47d5a53b8dde4228624ea02c2fac4f59 -- Anna’s Archive.pdf",
+    "Computational Intelligence/2.Threshold Logic Units",
+    "Programming Language/C++ Programing Language/1.Basic Facilities/1.2 Enumerations",
+    "Computational Intelligence/1.Introduction to Artificial Neural Networks",
+    "Computational Intelligence",
+    "Library/Programming Language/C++ Programming Language/Mastering QT 5_x - Second Edition_ Create stunning -- Guillaume Lazar; Robin Penea -- Second Edition, Paperback, 2018 -- Packt Publishing - ebooks -- 9781788993890 -- 0f95484fdb46ce72efa42c65150235e4 -- Anna’s Archive.pdf"
+  ]
+}

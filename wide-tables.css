@@ -1,0 +1,21 @@
+/* جدول‌ها عرض کامل بگیرند و وسط‌چین باشند */
+.markdown-preview-view table,
+.markdown-rendered table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  margin: 1em 0;
+  text-align: center; /* وسط‌چینی کل جدول */
+}
+
+/* وسط‌چینی برای سلول‌ها */
+.markdown-preview-view th,
+.markdown-rendered th,
+.markdown-preview-view td,
+.markdown-rendered td {
+  text-align: center;   /* محتوای سلول وسط‌چین */
+  vertical-align: middle; /* محتوای عمودی وسط */
+  padding: 6px;
+  border: 1px solid #ccc; /* خط مرز برای وضوح بیشتر */
+  word-wrap: break-word;
+}
